@@ -21,7 +21,7 @@
 
 ## 快速使用
 
-1. 直接双击运行仓库根目录的 `EyeFatigueReminder.exe`（Windows 10/11，系统自带 .NET Framework 4.x，无需安装）。
+1. 前往 [Releases](https://github.com/Sifu1982ADS/eye-fatigue-reminder/releases/latest) 下载 `EyeFatigueReminder.exe`，双击运行（Windows 10/11，系统自带 .NET Framework 4.x，无需安装）。
 2. **换位置**：按住鼠标左键拖动，松手后自动记住位置，保存到同目录的 `EyeFatigueReminder.ini`。
 3. **右键菜单**：
    - 顶部状态栏：显示距休息提醒还剩多久、已工作时间、是否到 40 分钟极限、休息剩余时间等。
@@ -54,12 +54,13 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 | 文件 | 说明 |
 |---|---|
-| `EyeFatigueReminder.exe` | 可直接运行的成品程序（Windows 10/11，.NET Framework 4.x） |
 | `EyeFatigueReminder.cs` | 完整 C# 源码（WinForms + GDI+ 分层窗口，无第三方依赖） |
 | `build.ps1` | 一键重新编译脚本，并生成图标与预览图 |
 | `docs/preview.png` | 各状态效果预览图（由程序自身生成） |
 | `README.md` / `README_EN.md` | 中文 / 英文说明 |
 | `LICENSE` | MIT License |
+
+Windows 成品程序 `EyeFatigueReminder.exe` 通过 [Releases](https://github.com/Sifu1982ADS/eye-fatigue-reminder/releases/latest) 提供下载，不直接放在源码目录中。
 
 运行时会在 exe 同目录生成 `EyeFatigueReminder.ini`，保存窗口位置与大小；删除该文件即可恢复默认位置和大小。
 
